@@ -1,0 +1,42 @@
+{
+  "synthetic/tag_clear_B52611023003_224.png": {
+    "batch_no": "B52611023003",
+    "bundle_no": "224",
+    "query_code": "B52611023003224",
+    "grade": "HRB400E",
+    "size": "20mmX9m",
+    "kind": "clear"
+  },
+  "synthetic/tag_blur_X32611056007_010.png": {
+    "batch_no": "X32611056007",
+    "bundle_no": "010",
+    "query_code": "X32611056007010",
+    "grade": "HPB300",
+    "size": "12mmX9m",
+    "kind": "blur"
+  },
+  "synthetic/tag_glare_B62611034008_241.png": {
+    "batch_no": "B62611034008",
+    "bundle_no": "241",
+    "query_code": "B62611034008241",
+    "grade": "HRB400E",
+    "size": "25mmX9m",
+    "kind": "glare"
+  },
+  "synthetic/tag_skew_X32610037006_019.png": {
+    "batch_no": "X32610037006",
+    "bundle_no": "019",
+    "query_code": "X32610037006019",
+    "grade": "HPB300",
+    "size": "10mmX9m",
+    "kind": "skew"
+  },
+  "synthetic/tag_multi_B52611119001_117.png": {
+    "batch_no": "B52611119001",
+    "bundle_no": "117",
+    "query_code": "B52611119001117",
+    "grade": "HRB400E",
+    "size": "16mmX9m",
+    "kind": "multi"
+  }
+}

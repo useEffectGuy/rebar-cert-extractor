@@ -1,0 +1,9 @@
+-r requirements.txt
+# Excel 导出
+openpyxl>=3.1
+# 新厂商接口逆向
+playwright>=1.40
+# 离线测试
+pytest>=7.4
+# 合成二维码样本，避免与 opencv-python 混装 contrib 包
+qrcode[pil]>=7.4
