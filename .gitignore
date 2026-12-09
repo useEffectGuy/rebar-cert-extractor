@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+# 生成物
+质保书/
+_done.json
+_汇总.json
+*.xlsx
+# 真实测试照片不纳入版本管理，合成黄金样本保留
+tests/fixtures/real/*
